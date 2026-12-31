@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ChatLog",
+  "version": "0.1.3",
+  "description": "Save the current ChatGPT conversation to a local ChatLog archive.",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "background": {"service_worker": "service-worker.js"},
+  "options_page": "options.html",
+  "content_scripts": [{
+    "matches": ["https://chatgpt.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
