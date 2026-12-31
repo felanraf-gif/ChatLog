@@ -13,7 +13,7 @@
 - Żądania POST wymagają tokenu `X-ChatLog-Token`.
 - Odbiornik sprawdza nagłówki Host i Origin.
 - Rozszerzenie ma ograniczone `matches` do `chatgpt.com` i host permission do lokalnego endpointu.
-- Pliki OAuth i token synchronizacji są przechowywane poza repozytorium, w katalogu użytkownika z uprawnieniami `0700`/`0600`.
+- Token odbiornika jest przechowywany w `chrome.storage.local`. Opcjonalne pliki OAuth i token synchronizacji są przechowywane poza repozytorium, w katalogu użytkownika z uprawnieniami `0700`/`0600`.
 - Zakres Google Drive ograniczono do `drive.file`.
 
 ## Dane, których nie wolno publikować

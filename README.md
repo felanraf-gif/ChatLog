@@ -67,7 +67,7 @@ Aplikacja używa ograniczonego zakresu `drive.file`; token i konfiguracja synchr
 ## Bezpieczeństwo i prywatność
 
 - Odbiornik nasłuchuje wyłącznie na `127.0.0.1`; żądania POST wymagają tokenu i sprawdzenia nagłówków Host/Origin.
-- Token rozszerzenia jest przechowywany w `chrome.storage.local`; konfiguracja OAuth i token Google Drive są przechowywane lokalnie w `~/.config/chatlog` z prawami katalogu `0700` i plików `0600`.
+- Token odbiornika jest przechowywany w `chrome.storage.local`. Opcjonalna konfiguracja OAuth i token Google Drive są przechowywane lokalnie w `~/.config/chatlog` z prawami katalogu `0700` i plików `0600`.
 - Zakres Google Drive to `drive.file`; synchronizacja nie uruchamia się automatycznie.
 - Nie umieszczaj w repozytorium prawdziwych tokenów, plików OAuth, archiwów rozmów, baz danych ani kopii zapasowych.
 - Rozmowy mogą zawierać dane osobowe i poufne informacje. Chroń lokalny katalog danych i kopie zapasowe.
@@ -92,4 +92,10 @@ Pomoc CLI:
 
 ```sh
 PYTHONPATH=src python3 -m chatlog.cli --help
+```
+
+Testy automatyczne (bez dodatkowych zależności):
+
+```sh
+PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
